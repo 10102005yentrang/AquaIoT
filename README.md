@@ -51,4 +51,12 @@ curl -s https://start.spring.io/starter.zip \
   -d packaging=jar \
   -d dependencies=web \
   -o starter.zip && unzip starter.zip && rm starter.zip
+Chạy backend 
+```sh
+docker-compose up -d
+```
+tắt 
+```sh
+docker-compose down
+```
   
