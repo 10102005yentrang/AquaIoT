@@ -63,5 +63,6 @@ docker-compose down
 ```
   
 chay docker local
-docker compose -f compose.dev.yaml up --build
-docker compose -f compose.dev.yaml exec backend ./mvnw compile
+docker compose -f compose.dev.yaml up --build --watch
+stop container
+docker-compose -f compose.dev.yaml down --remove-orphans   
