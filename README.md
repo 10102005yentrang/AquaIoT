@@ -37,3 +37,18 @@ The broker uses port **1883**. Both boards send updates every 30 seconds.
 If any of the 20 soil readings is zero, the ESP32 sends `null` for soil moisture. A missing reading is different from 0% moisture.
 
 **Before testing:** Use a trusted local network because the broker allows anonymous access. Disconnect the pump until you confirm which relay level turns it off.
+
+## Spring Boot backend
+init project URL
+
+curl -s https://start.spring.io/starter.zip \
+  -d type=maven-project \
+  -d language=java \
+  -d javaVersion=25 \
+  -d groupId=com.aquaiot \
+  -d artifactId=backend \
+  -d name=backend \
+  -d packaging=jar \
+  -d dependencies=web \
+  -o starter.zip && unzip starter.zip && rm starter.zip
+  
