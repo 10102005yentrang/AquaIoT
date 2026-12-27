@@ -8,6 +8,7 @@ services:
     volumes:
       - ./mqtt/config/mosquitto.conf:/mosquitto/config/mosquitto.conf:ro
       - mqtt_data:/mosquitto/data
+
   backend:
     build:
       context: ./backend
@@ -17,5 +18,8 @@ services:
     ports:
       - "20503:8080"
     restart: unless-stopped
+    depends_on:
+      - mqtt
+
 volumes:
   mqtt_data:

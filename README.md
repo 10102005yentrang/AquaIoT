@@ -40,7 +40,7 @@ If any of the 20 soil readings is zero, the ESP32 sends `null` for soil moisture
 
 ## Spring Boot backend
 init project URL
-
+```sh
 curl -s https://start.spring.io/starter.zip \
   -d type=maven-project \
   -d language=java \
@@ -51,7 +51,9 @@ curl -s https://start.spring.io/starter.zip \
   -d packaging=jar \
   -d dependencies=web \
   -o starter.zip && unzip starter.zip && rm starter.zip
+```
 Chạy backend 
+
 ```sh
 docker-compose up -d
 ```
@@ -60,3 +62,6 @@ tắt
 docker-compose down
 ```
   
+chay docker local
+docker compose -f compose.dev.yaml up --build
+docker compose -f compose.dev.yaml exec backend ./mvnw compile

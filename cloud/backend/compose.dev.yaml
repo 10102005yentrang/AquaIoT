@@ -1,0 +1,18 @@
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: Dockerfile.dev
+    volumes:
+      - ./src:/app/src
+      - ./pom.xml:/app/pom.xml
+      - m2_cache:/root/.m2
+    environment:
+      - SPRING_DEVTOOLS_RESTART_ENABLED=true
+      - SPRING_DEVTOOLS_RESTART_POLL_INTERVAL=1s
+      - SPRING_DEVTOOLS_RESTART_QUIET_PERIOD=400ms
+    ports:
+      - "8080:8080"
+
+volumes:
+  m2_cache:
