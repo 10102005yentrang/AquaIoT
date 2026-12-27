@@ -1,0 +1,63 @@
+# AquaIoT - repository root
+# Local credentials. Commit only blank examples.
+.env
+.env.*
+!.env.example
+secrets.h
+arduino_secrets.h
+/cloud/secrets/
+/cloud/mqtt/**/passwd
+/cloud/mqtt/**/passwordfile
+/cloud/mqtt/**/passwords
+/cloud/mqtt/**/password*.txt
+*.key
+*.p12
+*.pfx
+*.jks
+*.pem
+/cloud/backend/**/application-local.properties
+/cloud/backend/**/application-local.yml
+/cloud/backend/**/application-local.yaml
+/cloud/docker-compose.override.yml
+/cloud/docker-compose.override.yaml
+
+# Docker bind mounts and local backups (named volumes are managed by Docker)
+/cloud/runtime/
+/cloud/backups/
+/cloud/volumes/
+/cloud/mqtt/data/
+/cloud/mqtt/log/
+/cloud/influxdb/data/
+/cloud/postgres/data/
+/cloud/grafana/data/
+/cloud/telegraf/data/
+*.log
+
+# Arduino and PlatformIO
+/arduino/**/build/
+/arduino/**/.pio/
+/arduino/**/*.bin
+/arduino/**/*.elf
+/arduino/**/*.hex
+/arduino/**/*.map
+
+# Spring Boot (keep Maven/Gradle wrappers and source)
+/cloud/backend/target/
+/cloud/backend/build/
+/cloud/backend/.gradle/
+*.class
+
+# React
+node_modules/
+/cloud/frontend/dist/
+/cloud/frontend/build/
+/cloud/frontend/coverage/
+/cloud/frontend/.vite/
+
+# OS and IDE
+Thumbs.db
+Desktop.ini
+.DS_Store
+.idea/
+.vscode/
+*.iml
